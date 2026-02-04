@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Streamlit",
+    "description": "Turn data scripts into shareable web apps in minutes. Pure Python. No front-end experience required.",
+    "language": "python",
+    "category": "Web Apps",
+    "url": "https://github.com/streamlit/streamlit",
+    "why_good": "Instant gratification. You write Python, you get a UI. Perfect for AI demos."
+  },
+  {
+    "name": "LangChain",
+    "description": "Building applications with LLMs through composability.",
+    "language": "python",
+    "category": "AI Agents",
+    "url": "https://github.com/langchain-ai/langchain",
+    "why_good": "The industry standard for gluing AI to data. Huge community, infinite tutorials."
+  },
+  {
+    "name": "ScrapeGraphAI",
+    "description": "Python library for scraping utilizing LLMs and Graph logic.",
+    "language": "python",
+    "category": "Automation",
+    "url": "https://github.com/VinciGit00/Scrapegraph-ai",
+    "why_good": "Scraping that doesn't break when the website changes. Uses AI to find data."
+  },
+  {
+    "name": "CrewAI",
+    "description": "Framework for orchestrating role-playing, autonomous AI agents.",
+    "language": "python",
+    "category": "AI Agents",
+    "url": "https://github.com/joaomdmoura/crewAI",
+    "why_good": "Easiest way to build a 'team' of agents (Researcher, Writer, Editor)."
+  },
+  {
+    "name": "FastAPI",
+    "description": "Modern, fast (high-performance), web framework for building APIs with Python.",
+    "language": "python",
+    "category": "Backend",
+    "url": "https://github.com/fastapi/fastapi",
+    "why_good": "Write functions, get a robust API with automatic documentation (Swagger)."
+  },
+  {
+    "name": "Next.js",
+    "description": "The React Framework for the Web.",
+    "language": "javascript",
+    "category": "Web Apps",
+    "url": "https://github.com/vercel/next.js",
+    "why_good": "The gold standard for modern web dev. Vercel makes deployment one-click."
+  },
+  {
+    "name": "Vercel AI SDK",
+    "description": "The TypeScript toolkit for building AI-powered web applications.",
+    "language": "javascript",
+    "category": "AI Apps",
+    "url": "https://github.com/vercel/ai",
+    "why_good": "Streaming responses, UI components, and hooks specifically for chat apps."
+  },
+  {
+    "name": "Puppeteer",
+    "description": "Headless Chrome Node.js API.",
+    "language": "javascript",
+    "category": "Automation",
+    "url": "https://github.com/puppeteer/puppeteer",
+    "why_good": "Automate anything you do in a browser. Screenshots, form filling, testing."
+  },
+  {
+    "name": "Flowise",
+    "description": "Drag & drop UI to build your customized LLM flow.",
+    "language": "javascript",
+    "category": "Low Code",
+    "url": "https://github.com/FlowiseAI/Flowise",
+    "why_good": "Visual builder for LangChain. Great for seeing how the logic connects."
+  },
+  {
+    "name": "AutoGPT",
+    "description": "An experimental open-source attempt to make GPT-4 fully autonomous.",
+    "language": "python",
+    "category": "AI Agents",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT",
+    "why_good": "See the cutting edge of autonomous agents. Fun to run and watch it work."
+  },
+  {
+    "name": "Remotion",
+    "description": "Make videos programmatically with React.",
+    "language": "javascript",
+    "category": "Creative",
+    "url": "https://github.com/remotion-dev/remotion",
+    "why_good": "Code your video content. Perfect for automated social media clips."
+  },
+  {
+    "name": "Open Interpreter",
+    "description": "OpenAI's Code Interpreter in your terminal, running locally.",
+    "language": "python",
+    "category": "Automation",
+    "url": "https://github.com/OpenInterpreter/open-interpreter",
+    "why_good": "The ultimate 'Vibe Coder' tool. It writes and runs code for you."
+  }
+]
